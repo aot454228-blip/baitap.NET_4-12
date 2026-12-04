@@ -1,8 +1,8 @@
 # BÀI 6.8: HỆ THỐNG QUẢN LÝ BÀN BIDA & DỊCH VỤ GIẢI TRÍ (BILLIARDS CLUB MANAGEMENT SYSTEM)
 
-- **Sinh viên thực hiện:** Nguyễn Trường Giang
+- **Sinh viên thực hiện:** Ngô Trung Chiến
 - **Lớp:** D19CNPM3
-- **Mã sinh viên:** 24810310200
+- **Mã sinh viên:** 24810310198
 
 ## 1. Kiến trúc hệ thống
 Hệ thống được xây dựng bằng C# WinForms (.NET Framework) và SQL Server theo kiến trúc phân tầng **3-Tier**:
