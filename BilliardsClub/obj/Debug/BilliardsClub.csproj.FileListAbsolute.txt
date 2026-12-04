@@ -1,0 +1,10 @@
+C:\TaiLieuEPU\NamBa\KyMot\.NET DSK\BTTH\BTTH4-12\BilliardsClub\obj\Debug\BilliardsClub.csproj.AssemblyReference.cache
+C:\TaiLieuEPU\NamBa\KyMot\.NET DSK\BTTH\BTTH4-12\BilliardsClub\obj\Debug\GUI.frmMain.resources
+C:\TaiLieuEPU\NamBa\KyMot\.NET DSK\BTTH\BTTH4-12\BilliardsClub\obj\Debug\BilliardsClub.Properties.Resources.resources
+C:\TaiLieuEPU\NamBa\KyMot\.NET DSK\BTTH\BTTH4-12\BilliardsClub\obj\Debug\BilliardsClub.csproj.GenerateResource.cache
+C:\TaiLieuEPU\NamBa\KyMot\.NET DSK\BTTH\BTTH4-12\BilliardsClub\obj\Debug\BilliardsClub.csproj.CoreCompileInputs.cache
+C:\TaiLieuEPU\NamBa\KyMot\.NET DSK\BTTH\BTTH4-12\BilliardsClub\bin\Debug\BilliardsClub.exe.config
+C:\TaiLieuEPU\NamBa\KyMot\.NET DSK\BTTH\BTTH4-12\BilliardsClub\bin\Debug\BilliardsClub.exe
+C:\TaiLieuEPU\NamBa\KyMot\.NET DSK\BTTH\BTTH4-12\BilliardsClub\bin\Debug\BilliardsClub.pdb
+C:\TaiLieuEPU\NamBa\KyMot\.NET DSK\BTTH\BTTH4-12\BilliardsClub\obj\Debug\BilliardsClub.exe
+C:\TaiLieuEPU\NamBa\KyMot\.NET DSK\BTTH\BTTH4-12\BilliardsClub\obj\Debug\BilliardsClub.pdb
